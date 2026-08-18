@@ -1,0 +1,581 @@
+/* =========================
+   RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =========================
+   BODY
+========================= */
+
+body {
+
+    font-family: Arial, sans-serif;
+
+    color: white;
+
+    width: 100%;
+
+    min-height: 100vh;
+
+    margin: 0;
+
+    background-image: url("background.jpg");
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-attachment: fixed;
+
+    background-color: #575151;
+}
+
+
+/* =========================
+   MAIN CONTAINER
+========================= */
+
+.bodyDiv {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto;
+
+    background-color: rgba(71, 68, 68, 0.55);
+
+    border: 1px solid #444;
+
+    box-shadow: 0 0 30px rgba(98, 95, 95, 0.4);
+}
+
+
+/* =========================
+   NAVIGATION
+========================= */
+
+.navDiv {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 25px 40px;
+
+    background-color: rgba(10, 10, 10, 0.95);
+
+    border-bottom: 1px solid #444;
+}
+
+
+.navDiv h3 {
+
+    font-size: 22px;
+
+    color: #00d9ff;
+}
+
+
+.navDiv ul {
+
+    list-style-type: none;
+
+    display: flex;
+
+    gap: 30px;
+}
+
+
+.navDiv a {
+
+    text-decoration: none;
+
+    color: white;
+
+    font-size: 15px;
+}
+
+
+.navDiv a:hover {
+
+    color: #00d9ff;
+}
+
+
+/* =========================
+   INTRODUCTION
+========================= */
+
+.intro {
+    text-align: center;
+
+    padding: 100px 20px;
+
+    background-image:
+
+        linear-gradient(
+            rgba(0, 0, 0, 0.20),
+            rgba(0, 0, 0, 0.30)
+        ),
+
+        url("intro-background.jpg");
+
+    background-size: cover;
+
+    background-position: center;
+
+    border-bottom: 1px solid #444;
+}
+
+
+.intro h1 {
+
+    font-size: 55px;
+
+    margin-bottom: 15px;
+
+    color: white;
+}
+
+
+.intro p {
+
+    font-size: 20px;
+
+    color: #00d9ff;
+}
+
+
+/* =========================
+   THREE COLUMNS
+========================= */
+
+.columns {
+
+    display: grid;
+
+    grid-template-columns: 25% 25% 50%;
+
+    border-bottom: 1px solid #444;
+}
+
+
+/* =========================
+   PROJECTS
+========================= */
+
+.projects {
+
+    padding: 30px;
+
+    border-right: 1px solid #444;
+
+    background-color: rgba(25, 25, 25, 0.85);
+}
+
+
+.projects h3 {
+
+    color: #00d9ff;
+
+    margin-bottom: 25px;
+
+    font-size: 22px;
+}
+
+
+.projects p {
+
+    margin-bottom: 15px;
+
+    padding: 10px;
+
+    border-left: 3px solid #00d9ff;
+
+    background-color: rgba(255, 255, 255, 0.05);
+
+    transition: 0.2s;
+}
+
+
+.projects p:hover {
+
+    background-color: rgba(0, 217, 255, 0.12);
+
+    border-left-color: white;
+}
+
+
+.projects a {
+
+    display: block;
+
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 16px;
+}
+
+
+.projects a:hover {
+
+    color: #00d9ff;
+}
+
+
+/* =========================
+   WORK EXPERIENCE
+========================= */
+
+.work {
+
+    padding: 30px;
+
+    border-right: 1px solid #444;
+
+    background-color: rgba(20, 20, 20, 0.85);
+}
+
+
+.work h3 {
+
+    color: #00d9ff;
+
+    margin-bottom: 25px;
+
+    font-size: 22px;
+}
+
+
+.work p {
+
+    line-height: 1.7;
+
+    margin-bottom: 20px;
+
+    color: #ddd;
+}
+
+
+/* =========================
+   EDUCATION
+========================= */
+
+.education {
+
+    padding: 30px;
+
+    background-color: rgba(15, 15, 15, 0.9);
+}
+
+
+.education h3 {
+
+    color: #00d9ff;
+
+    margin-bottom: 20px;
+
+    font-size: 22px;
+}
+
+
+.education p {
+
+    line-height: 1.6;
+
+    margin-bottom: 15px;
+
+    color: #ddd;
+}
+
+
+.education ul {
+
+    margin-left: 20px;
+
+    margin-bottom: 20px;
+}
+
+
+.education li {
+
+    margin-bottom: 8px;
+
+    color: #ddd;
+}
+
+
+/* Academic Record */
+
+.education a {
+
+    display: inline-block;
+
+    padding: 10px 15px;
+
+    background-color: #00d9ff;
+
+    color: #111;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    border-radius: 5px;
+}
+
+
+.education a:hover {
+
+    background-color: white;
+
+    color: #111;
+}
+
+
+/* =========================
+   REVIEWS
+========================= */
+
+.reviews {
+
+    padding: 35px;
+
+    background-color: rgba(10, 10, 10, 0.9);
+
+    border-bottom: 1px solid #444;
+}
+
+
+.reviews h3 {
+
+    color: #00d9ff;
+
+    margin-bottom: 25px;
+
+    font-size: 22px;
+}
+
+
+.reviewContainer {
+
+    display: flex;
+
+    gap: 20px;
+}
+
+
+.review {
+
+    flex: 1;
+
+    padding: 25px;
+
+    border: 1px solid #444;
+
+    border-radius: 10px;
+
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+
+.review p {
+
+    line-height: 1.6;
+
+    margin-bottom: 20px;
+
+    color: #ddd;
+}
+
+
+.review small {
+
+    color: #00d9ff;
+}
+
+
+/* =========================
+   CONTACT
+========================= */
+
+.contact {
+
+    text-align: center;
+
+    padding: 50px 20px;
+
+    background-color: rgba(20, 20, 20, 0.9);
+
+    border-bottom: 1px solid #444;
+}
+
+
+.contact h3 {
+
+    color: #00d9ff;
+
+    margin-bottom: 15px;
+
+    font-size: 25px;
+}
+
+
+.contact p {
+
+    margin-bottom: 15px;
+
+    color: #ddd;
+}
+
+
+.contact a {
+
+    display: inline-block;
+
+    padding: 12px 25px;
+
+    background-color: #00d9ff;
+
+    color: #111;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    border-radius: 5px;
+}
+
+
+.contact a:hover {
+
+    background-color: white;
+
+    color: #111;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+
+    text-align: center;
+
+    padding: 25px;
+
+    background-color: rgba(5, 5, 5, 0.95);
+
+    color: #888;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media screen and (max-width: 900px) {
+
+    .columns {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .projects {
+
+        border-right: none;
+
+        border-bottom: 1px solid #444;
+
+    }
+
+
+    .work {
+
+        border-right: none;
+
+        border-bottom: 1px solid #444;
+
+    }
+
+
+    .reviewContainer {
+
+        flex-direction: column;
+
+    }
+
+}
+
+
+@media screen and (max-width: 600px) {
+
+    .navDiv {
+
+        flex-direction: column;
+
+        gap: 20px;
+
+        padding: 20px;
+
+    }
+
+
+    .navDiv ul {
+
+        gap: 15px;
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+
+    }
+
+
+    .intro {
+
+        padding: 70px 20px;
+
+    }
+
+
+    .intro h1 {
+
+        font-size: 38px;
+
+    }
+
+
+    .intro p {
+
+        font-size: 16px;
+
+    }
+
+
+    .projects,
+    .work,
+    .education {
+
+        padding: 25px;
+
+    }
+
+
+    .reviews {
+
+        padding: 25px;
+
+    }
+
+}
